@@ -13,11 +13,31 @@
     * Others...
   * Sort By (Match %)
   * Results
-    * User (many of these 3 per row)
+    * User (many of these; 3 per row)
       * Profile picture
       * Name
       * Age
       * Location
       * Match %
 
+* Profile
+  * Head
+  * User Essays
+  * Basic Details
+  * Match Questions
 
+* Match Question
+  * Head
+    * Back to Profile Link
+  * Main
+    * Friend Questions Header
+    * Question Box
+      * Question Text
+      * My Choice Options
+      * My Ideal Friend's Answer Checkboxes
+      * Importance Selector
+      * Explanation Textbox
+      * Answer or skip buttons
+  * Right Aside
+    * Highest Match Possible
+    * Total Questions Answered

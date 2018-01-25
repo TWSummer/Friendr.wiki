@@ -1,46 +1,77 @@
 ```js
 {
   entities: {
-    chirps: {
-      1: {
-        id: 1,
-        body: "bluebirds like blueberries",
-        author_id: 11,
-        likes: 12,
-        // current_user_likes allows us to know whether to post or delete a user's like!
-        current_user_likes: false
+    suggestedFriends: [
+      {
+        user_id: 207,
+        match%: 98
       },
-      2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        author_id: 25,
-        likes: 45,
-        current_user_likes: true
+      {
+        user_id: 55,
+        match%: 97
       },
-      3: {
-        id: 3,
-        body: "mayhaps I will sleep for the winter",
-        author_id: 25,
-        likes: 16,
-        current_user_likes: true
+      {
+        user_id: 400,
+        match%: 97
+      },
+      {
+        user_id: 183,
+        match%: 95
       }
-    },
+      ]
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
+      55: {
+        id: 55,
+        name: "Sarah",
+        location: "Oakland, CA",
+        distance: 8,
+        profile_image: *image*
       }
-      23: {
-        id: 23,
-        username: "blue_parakeet",
-        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
+      183: {
+        id: 183,
+        name: "Tommy",
+        location: "San Francisco, CA",
+        distance: 2,
+        profile_image: *image*
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      207: {
+        id: 207,
+        name: "Gillian",
+        location: "Hayward, CA",
+        distance: 13,
+        profile_image: *image*
+      },
+      400: {
+        id: 400,
+        name: "Brandon",
+        location: "San Mateo, CA",
+        distance: 6,
+        profile_image: *image*
       }
+    }, 
+    messages: {
+      received: [
+        {
+          author_id: 207,
+          title: "You seem cool",
+          body: "I love playing Pokemon Go too! Want to play together sometime?"
+          sent: "Jan 18 2018, 16:09:44"
+        }, 
+        {
+          author_id: 183,
+          title: "Let's get coffee",
+          body: "I have been wanting to find a friend that I could talk about physics with. Want to get coffee sometime?"
+          sent: "Jan 21 2018, 19:23:08"
+        }, 
+      ], 
+      sent: [
+        {
+          recipient_id: 55,
+          title: "Want to play doubles?",
+          body: "My friend and I have been looking for some friends to play doubles tennis against. Would you like to play against us?"
+          sent: "Jan 20 2018, 20:40:56"
+        }, 
+      ]
     }
   },
   ui: {

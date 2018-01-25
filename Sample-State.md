@@ -84,12 +84,12 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    questionForm: ["You must select an answer or skip this question", "You must choose an importance for the question or select 'all choices'"]
   },
   session: {
     id: 57,
-    username: "blue_hawk",
-    img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
+    name: "Theo",
+    profile_image: *image*
   }
 }
 ```

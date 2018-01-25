@@ -15,15 +15,14 @@
 ### `users`
 + `GET /api/users` - returns the user information for the User Search feature
 + `GET /api/users/:username` - returns details on an individual user
++ 'PATCH /api/users/:username` - updates user profile if username matches current user's username
 + `POST /api/users` - sign up
 
-### `chirps`
-+ `GET /api/chirps` - returns relevant chirps (filtered by `data`/`params`)
-+ `GET /api/chirps/:id` - returns chirp
-+ `POST /api/chirps` - creates a chirp
-+ `PATCH /api/chirps/:id` - edit a chirp
-+ `DELETE /api/chirps/:id` - remove a chirp
+### `messages`
++ `GET /api/messages` - returns messages the current user has received
++ `GET /api/messages/:id` - returns individual message
++ `POST /api/messages` - sends a message
 
-### `likes`
-+ `POST /api/likes` - like a chirp
-+ `DELETE /api/likes` - unlike a chirp
+### `questions`
++ `GET /api/questions` - returns the next question that the user has not answered
++ `POST /api/questions` - Adds user's answer to the question

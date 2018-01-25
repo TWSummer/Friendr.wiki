@@ -14,6 +14,7 @@
 
 ### `users`
 + `GET /api/users` - returns the user information for the User Search feature
++ `GET /api/users/:username` - returns details on an individual user
 + `POST /api/users` - sign up
 
 ### `chirps`

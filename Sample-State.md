@@ -72,6 +72,11 @@
           sent: "Jan 20 2018, 20:40:56"
         }, 
       ]
+    }, 
+    question: {
+      id: 39,
+      text: "How much time per week do you spend playing video games?",
+      options: ["<2 hours", "2-5 hours", "5-15 hours", ">15 hours"]
     }
   },
   ui: {

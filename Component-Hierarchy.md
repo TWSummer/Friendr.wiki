@@ -45,7 +45,7 @@
 * Messages
   * Header
   * Message List
-    *Message List Items (Many of these)
+    * Message List Items (Many of these)
       * Friend's Picture
       * Friend's Name
       * Message Glimpse

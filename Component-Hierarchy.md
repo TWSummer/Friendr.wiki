@@ -41,3 +41,12 @@
   * Right Aside
     * Highest Match Possible
     * Total Questions Answered
+
+* Messages
+  * Header
+  * Message List
+    *Message List Items (Many of these)
+      * Friend's Picture
+      * Friend's Name
+      * Message Glimpse
+      * Timestamp

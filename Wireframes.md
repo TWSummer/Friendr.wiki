@@ -6,18 +6,18 @@
 
 ![Logged In Home](https://i.imgur.com/ZvQzKUg.png)
 
-###User Profile
+### User Profile
 
 ![User Profile](https://i.imgur.com/LqMq5lt.png)
 
-###Friend Search
+### Friend Search
 
 ![Friend Search](https://i.imgur.com/b9ANu7W.png)
 
-###Messages
+### Messages
 
 ![Messages](https://i.imgur.com/9vaHOYr.png)
 
-###Questions
+### Questions
 
 ![Questions](https://i.imgur.com/QRE0GHE.png)

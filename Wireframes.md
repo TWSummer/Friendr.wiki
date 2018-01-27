@@ -2,7 +2,7 @@
 
 ![Logged Out](https://i.imgur.com/5zCVc0r.png)
 
-###Logged in Home
+### Logged in Home
 
 ![Logged In Home](https://i.imgur.com/ZvQzKUg.png)
 

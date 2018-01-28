@@ -42,12 +42,5 @@ Note: All other components are rendered inside of `MainPage`
 * `MessageIndexContainer` + `MessageIndex`
   * Route: `/#/messages`
   * State: `messages`
-
-* Messages
-  * Header
-  * Message List
-    * Message List Items (Many of these)
-      * Friend's Picture
-      * Friend's Name
-      * Message Glimpse
-      * Timestamp
+  * Components: 
+    * `MessageListItem`

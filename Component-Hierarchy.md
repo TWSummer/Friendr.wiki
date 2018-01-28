@@ -13,10 +13,19 @@
 
 Note: All other components are rendered inside of `MainPage`
 
-* Profile
-  * `Profile Container` + `Profile`
-    * Route: /#/profile/:username
-    * State: `profiles[:username]`
+## Profile
+* `Profile Container` + `Profile`
+  * Route: /#/profile/:username
+  * State: `profiles[:username]`
+  * Components:
+    * `ProfileHeader`
+    * `ProfileBody`
+      * `ProfileBodyItem`
+        * Needs ability to edit text
+    * `ProfileAside`
+
+## Search 
+
 
 * Browse Matches
   * Search Criteria

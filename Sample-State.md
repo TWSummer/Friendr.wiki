@@ -25,28 +25,28 @@
         name: "Sarah",
         location: "Oakland, CA",
         distance: 8,
-        profile_image: *image*
+        img_url: '/images/something.jpg'
       }
       183: {
         id: 183,
         name: "Tommy",
         location: "San Francisco, CA",
         distance: 2,
-        profile_image: *image*
+        img_url: '/images/something.jpg'
       },
       207: {
         id: 207,
         name: "Gillian",
         location: "Hayward, CA",
         distance: 13,
-        profile_image: *image*
+        img_url: '/images/something.jpg'
       },
       400: {
         id: 400,
         name: "Brandon",
         location: "San Mateo, CA",
         distance: 6,
-        profile_image: *image*
+        img_url: '/images/something.jpg'
       }
     }, 
     messages: {

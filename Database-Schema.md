@@ -15,8 +15,9 @@ column name | data type | details
 ---|---|----
 id | integer | not null, primary key
 user_id | integer | not null, indexed, unique
-birthdate | date | 
-gender | string | 
+name | string | not null
+birthdate | date | not null
+gender | string | not null
 latitude | double | 
 longitude | double | 
 about_me | text | 

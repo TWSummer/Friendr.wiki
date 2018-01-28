@@ -18,6 +18,15 @@ gender | string |
 latitude | double | 
 longitude | double | 
 
+# search_queries
+
+column name | data type | details
+---|---|----
+id | integer | not null, primary key
+user_id | integer | not null, indexed, unique
+min_age | integer | 
+max_age | integer |
+max_distance | integer | 
 
 
 

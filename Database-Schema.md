@@ -17,6 +17,9 @@ birthdate | date |
 gender | string | 
 latitude | double | 
 longitude | double | 
+about_me | text | 
+looking_for | text | 
+
 
 # search_queries
 
@@ -27,7 +30,7 @@ user_id | integer | not null, indexed, unique
 min_age | integer | 
 max_age | integer |
 max_distance | integer | 
-
+active_within | integer | number of days
 
 
 email	string	not null, indexed, unique

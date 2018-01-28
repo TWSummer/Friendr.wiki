@@ -86,3 +86,16 @@ column name | data type | details
 id | integer | not null, primary key
 user_id | integer | not null, indexed
 image_url | string | not null
+created_at | datetime | not null
+updated_at | datetime | not null
+
+# messages
+
+column name | data type | details
+---|---|----
+id | integer | not null, primary key
+sender_id | integer | not null, indexed
+recipient_id | integer | not null, indexed
+body | text | not null
+created_at | datetime | not null
+updated_at | datetime | not null

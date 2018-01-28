@@ -1,3 +1,21 @@
+# Functional Component Hierarchy
+
+* Root
+  * App
+    * Nav Bar
+    * Main Page
+    * Footer
+
+## Nav Bar
+* Left
+  * Logo
+  * Browse Friends
+  * Answer Questions
+* Right
+  * Messages
+  * Profile
+  * Logout
+
 * App
   * Nav Bar
     * Logo

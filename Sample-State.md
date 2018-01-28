@@ -89,7 +89,7 @@
   session: {
     id: 57,
     name: "Theo",
-    profile_image: *image*
+    image_url: '/images/abc123.jpg'
   }
 }
 ```

@@ -15,7 +15,7 @@ Note: All other components are rendered inside of `MainPage`
 
 ## Profile
 * `Profile Container` + `Profile`
-  * Route: /#/profile/:username
+  * Route: `/#/profile/:username`
   * State: `profiles[:username]`
   * Components:
     * `ProfileHeader`
@@ -26,42 +26,22 @@ Note: All other components are rendered inside of `MainPage`
 
 ## Search 
 
+* `SearchContainer` + `Search`
+  * Route: `/#/search`
+  * State: `search`
+  * Components: 
+    * `SearchResultItem`
 
-* Browse Matches
-  * Search Criteria
-    * Age Range
-    * Distance
-    * Others...
-  * Sort By (Match %)
-  * Results
-    * User (many of these; 3 per row)
-      * Profile picture
-      * Name
-      * Age
-      * Location
-      * Match %
+## Questions
 
-* Profile
-  * Head
-  * User Essays
-  * Basic Details
-  * Match Questions
+* `QuestionContainer` + `Question`
+  * Route: `/#/questions`
+  * State: `questions` + `question_options`
 
-* Match Question
-  * Head
-    * Back to Profile Link
-  * Main
-    * Friend Questions Header
-    * Question Box
-      * Question Text
-      * My Choice Options
-      * My Ideal Friend's Answer Checkboxes
-      * Importance Selector
-      * Explanation Textbox
-      * Answer or skip buttons
-  * Right Aside
-    * Highest Match Possible
-    * Total Questions Answered
+## Messages
+* `MessageIndexContainer` + `MessageIndex`
+  * Route: `/#/messages`
+  * State: `messages`
 
 * Messages
   * Header

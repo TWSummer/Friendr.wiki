@@ -7,22 +7,16 @@
     * Footer
 
 ## Nav Bar
-* Left
-  * Logo
-  * Browse Friends
-  * Answer Questions
-* Right
-  * Messages
-  * Profile
-  * Logout
+* Components
+  * `NavLinksContainer` + `NavLinks`
+    * State: `Session`
 
-* App
-  * Nav Bar
-    * Logo
-    * Browse Matches
-    * Messages
-    * Profile
-  * Main Page (all other components get rendered here)
+Note: All other components are rendered inside of `MainPage`
+
+* Profile
+  * `Profile Container` + `Profile`
+    * Route: /#/profile/:username
+    * State: `profiles[:username]`
 
 * Browse Matches
   * Search Criteria

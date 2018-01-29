@@ -50,28 +50,30 @@
       }
     }, 
     messages: {
-      received: [
-        {
-          author_id: 207,
-          title: "You seem cool",
-          body: "I love playing Pokemon Go too! Want to play together sometime?"
-          sent: "Jan 18 2018, 16:09:44"
-        }, 
-        {
-          author_id: 183,
-          title: "Let's get coffee",
-          body: "I have been wanting to find a friend that I could talk about physics with. Want to get coffee sometime?"
-          sent: "Jan 21 2018, 19:23:08"
-        }, 
-      ], 
-      sent: [
-        {
-          recipient_id: 55,
-          title: "Want to play doubles?",
-          body: "My friend and I have been looking for some friends to play doubles tennis against. Would you like to play against us?"
-          sent: "Jan 20 2018, 20:40:56"
-        }, 
-      ]
+      322: {
+        id: 322,
+        author_id: 207,
+        recipient_id: 57,
+        title: "You seem cool",
+        body: "I love playing Pokemon Go too! Want to play together sometime?"
+        sent: "Jan 18 2018, 16:09:44"
+      }, 
+      502: {
+        id: 502,
+        author_id: 57,
+        recipient_id: 55,
+        title: "Want to play doubles?",
+        body: "My friend and I have been looking for some friends to play doubles tennis against. Would you like to play against us?"
+        sent: "Jan 20 2018, 20:40:56"
+      }, 
+      581: {
+        id: 581,
+        author_id: 183,
+        recipient_id: 57,
+        title: "Let's get coffee",
+        body: "I have been wanting to find a friend that I could talk about physics with. Want to get coffee sometime?"
+        sent: "Jan 21 2018, 19:23:08"
+      } 
     }, 
     question: {
       id: 39,

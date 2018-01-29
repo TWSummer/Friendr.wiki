@@ -19,8 +19,8 @@
 + `POST /api/users` - sign up
 
 ### `messages`
-+ `GET /api/messages` - returns messages the current user has received
-+ `GET /api/messages/:id` - returns individual message
++ `GET /api/messages` - returns all conversations the current user is engaged in
++ `GET /api/messages/:username` - returns all messages the current user has exchanged with another user
 + `POST /api/messages` - sends a message
 
 ### `questions`

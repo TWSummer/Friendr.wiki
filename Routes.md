@@ -6,8 +6,8 @@
 + `/friends` - Search friends
 + `/users/:userName` - user profile
 + `/questions/` - Answer match questions
-+ `/messages/new` - create a message
-+ `/messages/:messageId` - View a message
++ `/messages/` - View messages index
++ `/messages/:username` - View conversation with another user, reply to messages.
 
 ---
 ## API Endpoints

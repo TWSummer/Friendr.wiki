@@ -79,6 +79,16 @@
       id: 39,
       text: "How much time per week do you spend playing video games?",
       options: ["<2 hours", "2-5 hours", "5-15 hours", ">15 hours"]
+    }, 
+    profiles: 
+      57: {
+        user_id:  57, 
+        name: "Theo", 
+        age: 29,
+        gender: "Male",
+        location: "Alameda, CA",
+        about_me: "A web developer in the San Francisco Bay Area who enjoys hiking, playing tennis, and browsing Reddit."
+      }
     }
   },
   ui: {

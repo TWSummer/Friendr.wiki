@@ -1,23 +1,23 @@
 ### When logged out
 
-![Logged Out](https://i.imgur.com/5zCVc0r.png)
+![Logged Out](https://i.imgur.com/LZwRkpV.png)
 
 ### Logged in Home
 
-![Logged In Home](https://i.imgur.com/ZvQzKUg.png)
+![Logged In Home](https://i.imgur.com/rwsFMeX.png)
 
 ### User Profile
 
-![User Profile](https://i.imgur.com/LqMq5lt.png)
+![User Profile](https://i.imgur.com/TD5Irdx.png)
 
 ### Friend Search
 
-![Friend Search](https://i.imgur.com/b9ANu7W.png)
+![Friend Search](https://i.imgur.com/2oNC237.png)
 
 ### Messages
 
-![Messages](https://i.imgur.com/9vaHOYr.png)
+![Messages](https://i.imgur.com/PTQTSpz.png)
 
 ### Questions
 
-![Questions](https://i.imgur.com/QRE0GHE.png)
+![Questions](https://i.imgur.com/UBgTYhY.png)

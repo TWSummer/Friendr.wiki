@@ -14,7 +14,7 @@
 Note: All other components are rendered inside of `MainPage`
 
 ## Profile
-* `Profile Container` + `Profile`
+* `ProfileContainer` + `Profile`
   * Route: `/#/profile/:username`
   * State: `profiles[:username]`
   * Components:

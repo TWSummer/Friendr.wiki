@@ -19,8 +19,8 @@ Note: All other components are rendered inside of `MainPage`
   * State: `profiles[:username]`
   * Components:
     * `ProfileHeader`
-    * `ProfileBody`
-      * `ProfileBodyItem`
+    * `ProfileSection`
+      * `ProfileSectionItem`
         * Needs ability to edit text
     * `ProfileAside`
 

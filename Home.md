@@ -1,3 +1,5 @@
+[Friendr Live App](https://make-friends.herokuapp.com/)
+
 [Component Hierarchy](https://github.com/TWSummer/FriendFinder/wiki/Component-Hierarchy)
 
 [Database Schema](https://github.com/TWSummer/FriendFinder/wiki/Database-Schema)
